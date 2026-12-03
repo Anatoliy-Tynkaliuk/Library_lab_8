@@ -1,0 +1,295 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    color-scheme: light;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #212529;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.app {
+    min-height: 100vh;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    padding: 20px 40px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #000;
+}
+
+
+nav {
+    display: flex;
+    gap: 8px;
+}
+
+nav button {
+    padding: 8px 16px;
+
+    background-color: #ffffff;
+    color: #212529;
+
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #f1f3f5;
+}
+
+
+main {
+    width: 95%;
+    max-width: 1150px;
+
+    margin: 30px auto;
+    padding: 30px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #000;
+}
+
+
+.form {
+    max-width: 650px;
+    margin-bottom: 30px;
+    padding: 22px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #343a40;
+}
+
+
+.field input,
+.field select,
+.form > input,
+.form > select {
+    width: 100%;
+    height: 40px;
+
+    padding: 8px 11px;
+
+    color: #212529;
+    background-color: #ffffff;
+
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.form > input:focus,
+.form > select:focus {
+    border-color: #6c757d;
+}
+
+input[type="date"] {
+    color: #212529;
+    background-color: #ffffff;
+
+    color-scheme: light;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 1;
+}
+
+select {
+    color: #212529;
+    background-color: #ffffff;
+
+    cursor: pointer;
+}
+
+select option {
+    color: #212529;
+    background-color: #ffffff;
+}
+
+.authors-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(200px, 1fr));
+
+    gap: 8px;
+}
+
+.authors-list label {
+    min-height: 38px;
+
+    padding: 8px 10px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+    font-weight: normal;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.authors-list label:hover {
+    background-color: #f1f3f5;
+}
+
+.authors-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+
+    margin: 0;
+}
+
+.form-actions {
+    display: flex;
+    gap: 8px;
+
+    margin-top: 5px;
+}
+
+button {
+    min-width: 75px;
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: #212529;
+    border: 1px solid #adb5bd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e9ecef;
+}
+
+.primary-button {
+    background-color: #343a40;
+    color: #ffffff;
+    border-color: #343a40;
+}
+
+.primary-button:hover {
+    background-color: #212529;
+}
+
+.secondary-button {
+    background-color: #ffffff;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+thead {
+    background-color: #f1f3f5;
+}
+
+th {
+    font-weight: 600;
+}
+
+th,
+td {
+    padding: 11px 12px;
+    text-align: left;
+    vertical-align: middle;
+    border: 1px solid #dee2e6;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+td button {
+    margin-right: 6px;
+}
+
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    main {
+        width: calc(100% - 20px);
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    .form {
+        max-width: 100%;
+    }
+
+    .authors-list {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
